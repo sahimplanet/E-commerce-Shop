@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Kanso Goods",
+  "description": "Modern e-commerce storefront with multi-provider sign-in, buyer concierge chat, and authenticated checkout.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
